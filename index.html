@@ -1,0 +1,451 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Ashesh Raghav — PhD Student, Marketing · ISB Hyderabad&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&amp;family=DM+Sans:wght@300;400;500&amp;family=DM+Mono:wght@400&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--ink:<span class="Apple-converted-space">      </span>#2B2118;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--ink-soft: #6B5744;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--paper:<span class="Apple-converted-space">    </span>#FAF6F0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--paper-2:<span class="Apple-converted-space">  </span>#F0E9DF;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent: <span class="Apple-converted-space">  </span>#B56A3A;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-2: #D4956A;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--line: <span class="Apple-converted-space">    </span>rgba(43,33,24,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--serif: 'Lora', Georgia, serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--sans:<span class="Apple-converted-space">  </span>'DM Sans', system-ui, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--mono:<span class="Apple-converted-space">  </span>'DM Mono', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--max: 800px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html { scroll-behavior: smooth; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--paper);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--sans);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-font-smoothing: antialiased;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a { color: var(--accent); text-decoration: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a:hover { text-decoration: underline; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* NAV */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed; top: 0; left: 0; right: 0; z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex; align-items: center; justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 18px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(250,246,240,0.9);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(10px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-name { font-family: var(--serif); font-size: 1rem; font-weight: 600; color: var(--ink); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links { display: flex; gap: 28px; list-style: none; font-size: 0.875rem; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links a { color: var(--ink-soft); transition: color 0.2s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links a:hover { color: var(--accent); text-decoration: none; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* HERO */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: var(--max);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 130px 24px 72px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr 200px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: start;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-text {}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-eyebrow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase; color: var(--accent); margin-bottom: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex; align-items: center; gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-eyebrow::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: ''; display: inline-block; width: 28px; height: 1px; background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--serif); font-size: clamp(2.2rem, 4.5vw, 3.2rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600; line-height: 1.2; letter-spacing: -0.01em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink); margin-bottom: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero h1 em { font-style: italic; color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-bio {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.975rem; color: var(--ink-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 36px; line-height: 1.75;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* PHOTO */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-photo {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; aspect-ratio: 3/4;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 4px; overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* BUTTONS */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block; padding: 11px 26px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent); color: #fff; border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500; font-size: 0.875rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: background 0.2s, transform 0.15s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary:hover { background: #9A5530; text-decoration: none; transform: translateY(-1px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-ghost {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block; padding: 11px 26px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid var(--line); color: var(--ink-soft); border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400; font-size: 0.875rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: border-color 0.2s, color 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-ghost:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* DIVIDER */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.divider {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: var(--max); margin: 0 auto; padding: 0 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none; border-top: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* SECTION */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section { max-width: var(--max); margin: 0 auto; padding: 68px 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.14em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase; color: var(--accent-2); margin-bottom: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--serif); font-size: 1.85rem; font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.25; margin-bottom: 28px; color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* RESEARCH */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-list { display: flex; flex-direction: column; gap: 28px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-item {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 26px 30px; background: var(--paper-2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 3px solid var(--accent); border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: box-shadow 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-item:hover { box-shadow: 0 4px 20px rgba(43,33,24,0.07); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-tag {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase; color: var(--accent-2); margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--serif); font-size: 1.05rem; font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 10px; line-height: 1.4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-desc { font-size: 0.875rem; color: var(--ink-soft); line-height: 1.65; margin-bottom: 12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.research-meta { font-size: 0.78rem; color: var(--accent); font-weight: 500; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* EXPERIENCE */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-list { display: flex; flex-direction: column; gap: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-item {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid; grid-template-columns: 130px 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0 28px; padding: 24px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-item:last-child { border-bottom: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-period {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--mono); font-size: 0.72rem; color: var(--accent-2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.05em; padding-top: 3px; line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-body h4 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--serif); font-size: 1rem; font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2px; color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-body .exp-org {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.83rem; color: var(--accent); margin-bottom: 8px; font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.exp-body p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem; color: var(--ink-soft); line-height: 1.65;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* EDUCATION */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.edu-list { display: flex; flex-direction: column; gap: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.edu-item {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 22px 28px; border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 4px; background: var(--paper);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: border-color 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.edu-item:hover { border-color: var(--accent-2); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.edu-item h4 { font-family: var(--serif); font-size: 1rem; font-weight: 600; margin-bottom: 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.edu-item p { font-size: 0.85rem; color: var(--ink-soft); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.edu-badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block; margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase; color: var(--accent-2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* ABOUT */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.about-text p { font-size: 0.95rem; color: var(--ink-soft); margin-bottom: 14px; line-height: 1.75; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.skills-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.skill-tag {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 5px 14px; border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px; font-size: 0.78rem; color: var(--ink-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--mono); letter-spacing: 0.03em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* CONTACT */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-block {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--paper-2); border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 48px; text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-block h2 { font-family: var(--serif); font-size: 1.8rem; margin-bottom: 12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-block p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink-soft); font-size: 0.93rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 420px; margin: 0 auto 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* FOOTER */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid var(--line); padding: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center; font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--ink-soft); font-family: var(--mono); letter-spacing: 0.04em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* RESPONSIVE */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 640px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>nav { padding: 14px 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav-links { gap: 14px; font-size: 0.8rem; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero { grid-template-columns: 1fr; padding: 100px 20px 52px; gap: 28px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-photo { width: 140px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section { padding: 52px 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.exp-item { grid-template-columns: 1fr; gap: 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.contact-block { padding: 32px 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- NAV --&gt;</p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;span class="nav-name"&gt;Ashesh Raghav&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="nav-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#research"&gt;Research&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#experience"&gt;Experience&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#education"&gt;Education&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/ul&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HERO --&gt;</p>
+<p class="p1">&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="hero-eyebrow"&gt;PhD Student (from Aug 2025) · Marketing · ISB Hyderabad&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Where &lt;em&gt;practice&lt;/em&gt; meets&lt;br&gt;the pursuit of why.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="hero-bio"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>I'm Ashesh Raghav — a marketing doctoral student at ISB Hyderabad and a practitioner with over a decade building and scaling EdTech businesses. My research asks how pricing, credibility, and trust shape consumer decisions in online higher education: questions I've lived before I studied them.</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-cta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#research" class="btn-primary"&gt;Research&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#experience" class="btn-ghost"&gt;Industry background&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="mailto:asheshrag@gmail.com" class="btn-ghost"&gt;Get in touch&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-photo"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="PHOTO_PLACEHOLDER" alt="Ashesh Raghav" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;hr class="divider" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- RESEARCH --&gt;</p>
+<p class="p1">&lt;section class="section" id="research"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="section-label"&gt;Research&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="section-title"&gt;What I study&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="research-list"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="research-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="research-tag"&gt;Working Paper · 2025&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 class="research-title"&gt;Influence of Pricing, Learner Testimonials, and Institutional Credibility on Enrollment Decision-Making in Indian Online Higher Education&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="research-desc"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Examines how three key signals — price structures, peer testimonials, and institutional brand — jointly affect a prospective learner's decision to enrol in an online degree programme. Grounded in primary research and informed by years of practitioner experience at India's leading EdTech firms.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="research-meta"&gt;Raghav, A. (2025) &amp;nbsp;·&amp;nbsp; Working Paper&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="research-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="research-tag"&gt;Journal Publication · 2011&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 class="research-title"&gt;An Overview of Occupational Hazards Due to Exposure to Noise in Mines and Its Solution via Active Noise Cancellation&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="research-desc"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Documented noise exposure risk in mechanised mining environments and proposed a specialised headphone design using active noise cancellation and band-pass filters to mitigate hazardous machine noise. Presented at the International Conference on Mining Sustainability, NIT Rourkela.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="research-meta"&gt;Raghav, A., Pahuja, S., &amp;amp; Jayanthu, S. (2011) &amp;nbsp;·&amp;nbsp; &lt;em&gt;The Indian Mining &amp;amp; Engineering Journal&lt;/em&gt;, 50(6)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;hr class="divider" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- EXPERIENCE --&gt;</p>
+<p class="p1">&lt;section class="section" id="experience"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="section-label"&gt;Industry Experience&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="section-title"&gt;A decade in EdTech&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="exp-list"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="exp-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-period"&gt;Sept 2022&lt;br&gt;– Present&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h4&gt;Associate Vice President – Sales&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="exp-org"&gt;upGrad Education Pvt. Ltd. · Gurgaon&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Led go-to-market, pricing, and positioning for high-involvement online degrees. Improved lead-to-payment conversion from 1.5% to 3% and drove a 40% improvement in contribution margins through tiered offerings and institutional co-creation with university partners. Analysed learner behaviour via testimonials, reducing refund rates from 12% to 3%.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="exp-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-period"&gt;Sept 2021&lt;br&gt;– Aug 2022&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h4&gt;Deputy General Manager – Sales&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="exp-org"&gt;Great Learning Education Services Pvt. Ltd. · Gurgaon&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Managed an $18M annual revenue portfolio with 100+ team members. Scaled online PGDM (Great Lakes) to $300K/month in 60 days by analysing early-stage consumer trust and pricing impact in online education.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="exp-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-period"&gt;June 2020&lt;br&gt;– Aug 2021&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h4&gt;Associate Director – Sales&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="exp-org"&gt;Unacademy (Sorting Hat Technologies) · Bengaluru&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Led Unacademy's strategic expansion into K–12, launching a video-based sales model that significantly improved conversion. Designed org structure, sales playbooks, and training for a new unit. Collaborated with product and content teams to analyse learner feedback and behavioural data.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="exp-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-period"&gt;Apr 2019&lt;br&gt;– May 2020&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h4&gt;Regional Head – Sales&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="exp-org"&gt;Vedantu Innovations Pvt. Ltd. · Gurgaon&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Launched operations in 13 Indian cities and led a 400-member sales team. Scaled monthly revenue from $75K to $1M in 12 months, demonstrating rapid consumer adoption in live online tutoring.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="exp-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-period"&gt;Mar 2017&lt;br&gt;– Mar 2019&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h4&gt;Co-founder&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="exp-org"&gt;Sundane Energy Pvt. Ltd. · Gurgaon&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Founded and scaled a clean-tech startup to $250K ARR, deploying rooftop solar PV across states through NBFC partnerships — gaining early insight into price sensitivity and consumer adoption in emerging markets.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="exp-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-period"&gt;July 2016&lt;br&gt;– Oct 2018&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="exp-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h4&gt;Market Manager – Sales&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="exp-org"&gt;XSEED Education Pte. Ltd. · Gurgaon&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Drove school outreach and enrollment across North India, onboarding 250+ schools in a year, building early understanding of institutional adoption in K–12 education.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;hr class="divider" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- EDUCATION --&gt;</p>
+<p class="p1">&lt;section class="section" id="education"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="section-label"&gt;Education&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="section-title"&gt;Academic background&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="edu-list"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="edu-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="edu-badge"&gt;Doctoral Programme · from Aug 2025&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h4&gt;PhD in Management (Marketing)&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Indian School of Business (ISB) · Hyderabad, India&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="edu-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="edu-badge"&gt;Post Graduate Diploma · 2016&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h4&gt;PGDM, Specialisation: Marketing&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;IMT Ghaziabad · India &amp;nbsp;·&amp;nbsp; Equivalent to MBA&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="edu-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="edu-badge"&gt;Bachelor of Technology · 2012&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h4&gt;B.Tech in Mining Engineering&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;NIT Rourkela · India&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;hr class="divider" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- ABOUT --&gt;</p>
+<p class="p1">&lt;section class="section" id="about"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="section-label"&gt;About&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="section-title"&gt;A bit about me&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="about-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="about-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>I started my career as a mining engineer, moved into education sales, co-founded a solar energy startup, and eventually found myself running large revenue teams at some of India's fastest-growing EdTech companies. Somewhere along the way, the practitioner's questions accumulated: &lt;em&gt;Why do some price points work and others don't? Why does a stranger's testimonial move a learner more than a brand's promise?&lt;/em&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Those questions led me to ISB, where I begin my PhD in Marketing in August 2025. My research focuses on consumer decision-making in online higher education — pricing signals, institutional credibility, and trust — a context I know from both sides of the table.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>I'm proficient in R, Python, SPSS, SQL, and Tableau, and I have a deep interest in bringing field-level insight into experimental and quantitative research designs.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>I'm based in Gurgaon, volunteer with Teach for India, and am a regular blood donor with Rotary International.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="skills-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;R&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;Python&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;SPSS&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;SQL&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;Tableau&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;Excel (Advanced)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;Mendeley&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;Zotero&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;Hindi&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="skill-tag"&gt;English&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;hr class="divider" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- CONTACT --&gt;</p>
+<p class="p1">&lt;section class="section" id="contact"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="contact-block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Let's talk&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;I'm happy to discuss research ideas, collaborations, or the EdTech industry. Reach me at:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="contact-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="mailto:asheshrag@gmail.com" class="btn-primary"&gt;asheshrag@gmail.com&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="tel:+919643573785" class="btn-ghost"&gt;+91 964 357 3785&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="https://linkedin.com" target="_blank" rel="noopener" class="btn-ghost"&gt;LinkedIn&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>© 2025 Ashesh Raghav &amp;nbsp;·&amp;nbsp; ISB Hyderabad &amp;nbsp;·&amp;nbsp; Gurgaon, India</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
